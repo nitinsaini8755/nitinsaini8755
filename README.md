@@ -340,12 +340,12 @@ I'm always interested in meeting people who are building, learning, experimentin
 
 # 📫 Connect With Me
 
-| Platform     | Link                               |
-| ------------ | ---------------------------------- |
-| 💻 GitHub    | `https://github.com/YOUR_USERNAME` |
-| 💼 LinkedIn  | `YOUR_LINKEDIN_URL`                |
-| 📧 Email     | `YOUR_EMAIL`                       |
-| 🌐 Portfolio | `YOUR_PORTFOLIO_URL`               |
+| Platform     | Link                                                   |
+| ------------ | ------------------------------------------------------ |
+| 💻 GitHub    | `https://github.com/nitinsaini8755`                    |
+| 💼 LinkedIn  | `https://www.linkedin.com/in/nitin-saini-1b2640323/`   |
+| 📧 Email     | `nitinworkbench@gmail.com`                             |
+| 🌐 Portfolio | `-------`                                              |
 
 ---
 
